@@ -1,0 +1,18 @@
+/* 1. Import the Tailwind CSS core */
+@import "tailwindcss";
+
+/* 2. Define custom theme extensions using the @theme directive */
+@theme {
+    /* --- CUSTOM FONT FAMILIES --- */
+    /* Prefix with '--font-' to create utility classes like 'font-island' */
+    --font-island: "Island Moments", cursive;
+    --font-halant: "Halant", serif;
+    --font-instrument: "Instrument Sans", sans-serif;
+
+    /* --- CUSTOM BACKGROUND IMAGES --- */
+    /* Prefix with '--background-image-' to create utility classes like 'bg-texture' */
+    --background-image-texture: url('/src/assets/BG.png');
+}
+
+/* IMPORTANT: Ensure you include your @font-face rules here for the fonts 
+   like "Island Moments", "Halant", and "Instrument Sans" to actually load. */
