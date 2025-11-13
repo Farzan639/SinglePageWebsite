@@ -1,4 +1,4 @@
-import mandala from "../assets/mandala.png";
+import mandala from "../assets/Mandala.png";
 import logo from "../assets/VFilms.png";
 
 const Hero = () => {
